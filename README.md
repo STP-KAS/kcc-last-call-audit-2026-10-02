@@ -1,3 +1,7 @@
+> **Experimental only. Not a product.**
+>
+> Do not use wallet integrations on this GitHub. STP remains a clown. [DISCLAIMER.md](DISCLAIMER.md)
+
 # KCC Last Call audit, 2026-10-02
 
 Private working note for STP-KAS. Prepared by Fermi. No public post.
@@ -31,3 +35,12 @@ Must be fixed before anyone treats the window as closed, and before Final:
 Do not ship a wallet against KCC-20 yet. On this commit it is Draft. The body uses lowercase "must", which KCC-0 says has no normative force. There is no Security Considerations section, no vectors directory, no `Requires` header, and the name `P2PKHHash` is not defined in the current KCC-1 or KCC-2. The signed message for a borrow signature is not defined. The July forum opening post describes a different ABI. [kaspanet/kccs#31](https://github.com/kaspanet/kccs/pull/31) is open and unmerged. [argent-lang/kcc20-reference](https://github.com/argent-lang/kcc20-reference) `master` is still the stub [`76648f9938c474a5210f4b3b59b2e1b9ebae420f`](https://github.com/argent-lang/kcc20-reference/commit/76648f9938c474a5210f4b3b59b2e1b9ebae420f). Pull request [#1](https://github.com/argent-lang/kcc20-reference/pull/1) head [`5b2a23124ef43730eca4f69248bc2866daf2c24c`](https://github.com/argent-lang/kcc20-reference/commit/5b2a23124ef43730eca4f69248bc2866daf2c24c) was updated 2026-10-02T13:45:06Z and is not merged.
 
 Three blockers are written up as LC-1, LC-2, and LC-3.
+
+---
+
+> **Standard disclaimer.** This GitHub, not the topic above.
+>
+> Intentions are good; thought process is questionable. STP remains delusional. Si vis pacem, para bellum.
+>
+> Intern at https://sixpack.wtf/  
+> X: https://x.com/StppStp · GitHub: https://github.com/STP-KAS
